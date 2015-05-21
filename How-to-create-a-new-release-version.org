@@ -19,7 +19,7 @@ rm -r Incubate/
 mv README.md screenshot.png ..
 # Generate help html documentation (in Dymola)
 # Remove Incubate entry from package.order file
-# might want to adapt README.md and librarinfo.mos
+# might want to adapt README.md, UsersGuide.mo (ReleaseNotes) and librarinfo.mos
 cd ..
 git add -A .
 git commit --amend -m"Created v1.1 release"

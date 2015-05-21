@@ -1,5 +1,8 @@
 * Creating a release version from the master branch
-  This is just a little memo how to create a release version from the master branch. The following shell commands were used to create the v1.1 release:
+
+Should have a look at [[https://github.com/xogeny/impact/blob/master/resources/docs/modelica2015/paper/impact.md#impact-on-library-developers]] for future releases.
+
+This is just a little memo how to create a release version from the master branch. The following shell commands were used to create the v1.1 release:
 #+BEGIN_SRC shell-script
 cd Modelica_DeviceDrivers
 mkdir /tmp/MDD; cp -r * /tmp/MDD

@@ -1,6 +1,6 @@
 * Creating a release version from the master branch
 
-Using the Github release workflow. Todo document it better?
+Using a Github release workflow.
 
 Since release v1.4.0
  * Switched to [semantic versioning](http://semver.org/).

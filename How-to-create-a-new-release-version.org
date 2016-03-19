@@ -1,6 +1,22 @@
 * Creating a release version from the master branch
 
-Should have a look at [[https://github.com/xogeny/impact/blob/master/resources/docs/modelica2015/paper/impact.md#impact-on-library-developers]] for future releases.
+Using the Github release workflow. Todo document it.
+
+#+BEGIN_SRC shell-script
+cd Modelica_DeviceDrivers
+rm -r Incubate/
+# Generate help html documentation (in Dymola)
+# Remove Incubate entry from package.order file
+# Check whether to adapt README.md, UsersGuide.mo (ReleaseNotes) and librarinfo.mos
+# ...
+#+END_SRC
+
+- Remind [[https://github.com/xogeny/impact/blob/master/resources/docs/modelica2015/paper/impact.md#impact-on-library-developers]] for future releases.
+- Write release script using [[https://github.com/aktau/github-release]]?
+
+** Outdated information
+
+The old way of releasing. It is outdated now.
 
 This is just a little memo how to create a release version from the master branch. The following shell commands were used to create the v1.1 release:
 #+BEGIN_SRC shell-script

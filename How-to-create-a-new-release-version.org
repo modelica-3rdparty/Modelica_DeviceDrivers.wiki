@@ -1,7 +1,5 @@
 * Creating a release version from the master branch
 
-Using a Github release workflow.
-
 Since release v1.4.0
  * Switched to [semantic versioning](http://semver.org/).
  * Migrated to new release process motivated by [impact-on-library-developers](https://github.com/xogeny/impact/blob/master/resources/docs/modelica2015/paper/impact.md#impact-on-library-developers).
@@ -16,7 +14,7 @@ tar czf Modelica_DeviceDrivers_v1_4_4.tar.gz Modelica_DeviceDrivers/
 zip -r Modelica_DeviceDrivers_v1_4_4.zip Modelica_DeviceDrivers
 #+END_SRC
 
-Go to release page on github create new release. Enter tag, release text, and upload the *.tar.gz and *.zip.
+Go to release page on github project site and create a new release. Enter tag, release text, and upload the *.tar.gz and *.zip.
 
 - Write release script using [[https://github.com/aktau/github-release]]?
 

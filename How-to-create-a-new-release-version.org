@@ -1,17 +1,23 @@
 * Creating a release version from the master branch
 
-Using the Github release workflow. Todo document it.
+Using the Github release workflow. Todo document it better?
+
+Since release v1.4.0
+ * Switched to [semantic versioning](http://semver.org/).
+ * Migrated to new release process motivated by [impact-on-library-developers](https://github.com/xogeny/impact/blob/master/resources/docs/modelica2015/paper/impact.md#impact-on-library-developers).
 
 #+BEGIN_SRC shell-script
 cd Modelica_DeviceDrivers
 rm -r Incubate/
-# Generate help html documentation (in Dymola)
 # Remove Incubate entry from package.order file
+# ?????Generate help html documentation (in Dymola)
 # Check whether to adapt README.md, UsersGuide.mo (ReleaseNotes) and librarinfo.mos
-# ...
+tar czf Modelica_DeviceDrivers_v1_4_4.tar.gz Modelica_DeviceDrivers/
+zip -r Modelica_DeviceDrivers_v1_4_4.zip Modelica_DeviceDrivers
 #+END_SRC
 
-- Remind [[https://github.com/xogeny/impact/blob/master/resources/docs/modelica2015/paper/impact.md#impact-on-library-developers]] for future releases.
+Go to release page on github create new release. Enter tag, release text, and upload the *.tar.gz and *.zip.
+
 - Write release script using [[https://github.com/aktau/github-release]]?
 
 ** Outdated information

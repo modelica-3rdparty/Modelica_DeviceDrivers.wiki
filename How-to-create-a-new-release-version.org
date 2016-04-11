@@ -5,6 +5,8 @@ Since release v1.4.0
  * Migrated to new release process motivated by [impact-on-library-developers](https://github.com/xogeny/impact/blob/master/resources/docs/modelica2015/paper/impact.md#impact-on-library-developers).
 
 #+BEGIN_SRC shell-script
+rm build.drone.io.txt
+rm .travis.yml
 cd Modelica_DeviceDrivers
 rm -r Incubate/
 # Remove Incubate entry from package.order file

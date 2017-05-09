@@ -1,4 +1,18 @@
 * Creating a release version from the master branch
+Since release v1.5.0
+* Just download zip package from Github (alternative use git archive ...)
+#+BEGIN_SRC shell-script
+cd Modelica_DeviceDrivers-master/Modelica_DeviceDrivers
+rm -r Incubate/
+# Remove Incubate entry from package.order file
+# ?????Generate help html documentation (in Dymola)
+# Check whether to adapt UsersGuide.mo (ReleaseNotes) and librarinfo.mos
+cd ..
+tar czf Modelica_DeviceDrivers_v1_5_0.tar.gz Modelica_DeviceDrivers/
+zip -r Modelica_DeviceDrivers_v1_5_0.zip Modelica_DeviceDrivers
+# Check whether to adapt project README.md
+#+END_SRC
+
 
 Since release v1.4.0
  * Switched to [[http://semver.org/][semantic versioning]].

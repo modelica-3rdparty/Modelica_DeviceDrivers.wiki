@@ -1,4 +1,24 @@
 * Creating a release version from the master branch
+Since release v1.5.1
+ * Mostly the same as v1.5.0, but using a dedicated `release` branch
+ * Clone a fresh clean repo from github and do some testing
+ * Merge relevant master commits into `release` branch, possibly using an delete and replace all strategy similar to the "old way of releasing" at the bottom
+
+#+BEGIN_SRC shell-script
+cd Modelica_DeviceDrivers
+git checkout release
+# Check `rm -r Incubate/`
+# Check that there is no `Incubate` entry in package.order file
+# Check whether versioning information in `package.mo` and librarinfo.mos is adapted
+# Check whether UsersGuide.mo (ReleaseNotes) needs update
+# ?????Generate help html documentation (in Dymola)
+git archive -o Modelica_DeviceDrivers_v1_5_1.zip --prefix="Modelica_DeviceDrivers 1.5.1/" HEAD:Modelica_DeviceDrivers/
+git archive -o Modelica_DeviceDrivers_v1_5_1.tar.gz --prefix="Modelica_DeviceDrivers 1.5.1/" HEAD:Modelica_DeviceDrivers/
+# Check whether to adapt project README.md
+#+END_SRC
+
+Go to release page on github project site and create a new release. Enter tag, release text, and upload the *.tar.gz and *.zip.
+
 Since release v1.5.0
  * Just download zip package from master branch in Github (alternative use git archive ...)
 

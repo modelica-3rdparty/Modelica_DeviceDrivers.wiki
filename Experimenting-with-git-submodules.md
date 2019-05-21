@@ -1,6 +1,6 @@
 # Experimenting with git submodules
 
-As of 2019-05-17 the master branch doesn't use git submodules. These are just some notes from experimenting with it.
+As of 2019-05-21 the master branch uses git submodules. These are just some notes from experimenting with it.
 
 ## Adding
 
